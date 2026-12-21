@@ -1,4 +1,10 @@
 {
   "schema": 1,
-  "sources": {}
+  "sources": {
+    "github-actions-security": {
+      "url": "https://docs.github.com/en/actions/reference/security/secure-use",
+      "sha256": "a889a0562c8a6ca7c2592815a01beeead50b17cb2e06dc61c61d88e8731774cd",
+      "observed_on": "2026-12-21"
+    }
+  }
 }
